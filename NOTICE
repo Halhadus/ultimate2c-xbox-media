@@ -1,0 +1,4 @@
+Includes modified U2C Firmware Toolkit sources under GPL-3.0-or-later.
+Original license identifiers and credits are retained under upstream/.
+See SOURCES.md for attribution and firmware/toolchain provenance.
+Vendor firmware is obtained separately and is not licensed under the GPL.

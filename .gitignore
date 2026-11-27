@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.o
+*.elf
+*.tmp
+/backups/
+/stock/
+/firmware/*.bin
+/firmware/*.dat
+/src/controller-*.bin
+/src/dongle-*.bin
